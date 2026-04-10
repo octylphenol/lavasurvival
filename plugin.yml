@@ -1,0 +1,11 @@
+name: LavaSurvival
+version: 1.5.9 BETA
+author: Download_Fritz
+main: bukkit.Download_Fritz.lavasurvival.LavaSurvival
+commands:
+  lavasurvival:
+    description:
+    usage:
+  ls:
+    description:
+    usage:
